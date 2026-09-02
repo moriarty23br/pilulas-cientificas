@@ -76,13 +76,14 @@ function renderList() {
       const desc = ep.description
         ? ep.description.split("\n")[0]
         : "Toque para ouvir esta pílula científica.";
+      const href = ep.slug ? `episodios/${ep.slug}.html` : ep.site_url || "#";
       return `
-        <article class="episode-card${active}" data-index="${i}" role="button" tabindex="0">
+        <article class="episode-card${active}" data-index="${i}" data-id="${ep.id}">
           <button class="ep-play" type="button" aria-label="Ouvir ${ep.title}">
-            <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor"><path d="M8 5.14v13.72L19 12 8 5.14z"/></svg>
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M8 5.14v13.72L19 12 8 5.14z"/></svg>
           </button>
           <div class="ep-body">
-            <h3>${ep.title}</h3>
+            <h3><a href="${href}">${ep.title}</a></h3>
             <p>${desc}</p>
           </div>
           <div class="ep-meta">
@@ -109,7 +110,6 @@ function loadEpisode(index, autoplay) {
   els.total.textContent = formatDuration(ep.duration);
   els.current.textContent = "0:00";
   els.seek.value = 0;
-  document.title = `${ep.title} — Pílulas científicas`;
   renderList();
   if (autoplay) {
     els.audio.play().catch(() => {});
@@ -216,16 +216,9 @@ async function init() {
   if (state.episodes[0]) loadEpisode(0, false);
 
   els.list.addEventListener("click", (e) => {
+    if (e.target.closest("a")) return;
     const card = e.target.closest(".episode-card");
     if (!card) return;
-    loadEpisode(Number(card.dataset.index), true);
-  });
-
-  els.list.addEventListener("keydown", (e) => {
-    if (e.key !== "Enter" && e.key !== " ") return;
-    const card = e.target.closest(".episode-card");
-    if (!card) return;
-    e.preventDefault();
     loadEpisode(Number(card.dataset.index), true);
   });
 

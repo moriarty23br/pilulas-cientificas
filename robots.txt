@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://moriarty23br.github.io/pilulas-cientificas/sitemap.xml
