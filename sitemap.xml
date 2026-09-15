@@ -2,9 +2,21 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <url>
     <loc>https://moriarty23br.github.io/pilulas-cientificas/</loc>
-    <lastmod>2026-08-30</lastmod>
+    <lastmod>2026-09-12</lastmod>
     <changefreq>daily</changefreq>
     <priority>1.0</priority>
+  </url>
+  <url>
+    <loc>https://moriarty23br.github.io/pilulas-cientificas/episodios/episodio-77-conflitos-de-interesse-em-ias-lucro-corporativo-vs-bem-estar-do-usuario.html</loc>
+    <lastmod>2026-09-12</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://moriarty23br.github.io/pilulas-cientificas/episodios/episodio-76-o-impacto-de-microbios-orais-na-tumorogenese-mamaria.html</loc>
+    <lastmod>2026-09-06</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
   </url>
   <url>
     <loc>https://moriarty23br.github.io/pilulas-cientificas/episodios/episodio-75-cannabis-e-o-declinio-cognitivo-da-juventude-a-meia-idade.html</loc>
