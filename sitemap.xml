@@ -2,9 +2,69 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <url>
     <loc>https://moriarty23br.github.io/pilulas-cientificas/</loc>
-    <lastmod>2026-09-12</lastmod>
+    <lastmod>2026-12-29</lastmod>
     <changefreq>daily</changefreq>
     <priority>1.0</priority>
+  </url>
+  <url>
+    <loc>https://moriarty23br.github.io/pilulas-cientificas/episodios/episodio-87-glp-1-e-mortalidade-cardiovascular-em-transtornos-mentais-graves.html</loc>
+    <lastmod>2026-12-29</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://moriarty23br.github.io/pilulas-cientificas/episodios/episodio-86-resposta-cerebral-distinta-a-psilocibina-no-autismo.html</loc>
+    <lastmod>2026-12-21</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://moriarty23br.github.io/pilulas-cientificas/episodios/episodio-85-a-origem-do-metabolismo-em-fontes-hidrotermicas-de-fosfito.html</loc>
+    <lastmod>2026-12-14</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://moriarty23br.github.io/pilulas-cientificas/episodios/episodio-84-mtch2-controle-da-demanda-energetica-e-adipogenese.html</loc>
+    <lastmod>2026-11-29</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://moriarty23br.github.io/pilulas-cientificas/episodios/episodio-83-design-generativo-de-bacteriofagos-com-modelos-de-linguagem-genomica.html</loc>
+    <lastmod>2026-11-20</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://moriarty23br.github.io/pilulas-cientificas/episodios/episodio-82-o-secretoma-da-senescencia-e-a-disseminacao-metastatica-do-cancer.html</loc>
+    <lastmod>2026-11-16</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://moriarty23br.github.io/pilulas-cientificas/episodios/episodio-81-microbiota-oral-e-intestinal-na-personalidade-psicopatica-estudo-transversal.html</loc>
+    <lastmod>2026-11-11</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://moriarty23br.github.io/pilulas-cientificas/episodios/episodio-80-genetica-do-temperamento-na-primeira-infancia-estudo-de-associacao-genomica.html</loc>
+    <lastmod>2026-10-18</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://moriarty23br.github.io/pilulas-cientificas/episodios/episodio-79-expandindo-o-proteoma-humano-com-microproteinas-e-peptideinas.html</loc>
+    <lastmod>2026-09-28</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://moriarty23br.github.io/pilulas-cientificas/episodios/episodio-78-mitocatch-sistema-de-transplante-mitocondrial-em-tipos-celulares-especificos.html</loc>
+    <lastmod>2026-09-21</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
   </url>
   <url>
     <loc>https://moriarty23br.github.io/pilulas-cientificas/episodios/episodio-77-conflitos-de-interesse-em-ias-lucro-corporativo-vs-bem-estar-do-usuario.html</loc>
