@@ -398,6 +398,7 @@ h2 {
 .platform-card.amazon .platform-icon { color: #ff9900; }
 .platform-card.castnews .platform-icon { color: var(--blue); }
 .platform-card.spreaker .platform-icon { color: #f5c518; }
+.platform-card.pocketcasts .platform-icon { color: #f43e37; }
 
 .search-wrap input {
   width: min(360px, 100%);
