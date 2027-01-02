@@ -12,9 +12,29 @@
       "image": "https://d3wo5wojvuv7l.cloudfront.net/images.spreaker.com/original/e58bf9b40b82b997771b7130618bf65f.jpg",
       "url": "https://www.spreaker.com/user/hugo-melo--18439880"
     },
-    "last_episode_at": "2026-12-29 13:59:30"
+    "last_episode_at": "2026-12-30 23:00:02"
   },
   "episodes": [
+    {
+      "id": 77300353,
+      "title": "Episódio 88 - Psilocibina Restaura Neuroplasticidade e Comportamento após Estresse Crônico em Ratos",
+      "published_at": "2026-12-30 23:00:02",
+      "duration": 1174906,
+      "playback_url": "https://api.spreaker.com/v2/episodes/77300353/play.mp3",
+      "download_url": "https://api.spreaker.com/v2/episodes/77300353/download.mp3",
+      "site_url": "https://www.spreaker.com/episode/episodio-88-psilocibina-restaura-neuroplasticidade-e-comportamento-apos-estresse-cronico-em-ratos--77300353",
+      "image_url": "https://d3wo5wojvuv7l.cloudfront.net/images.spreaker.com/original/c4f6685b62625714762069b889432026.jpg",
+      "description": "Este estudo investigou os efeitos da psilocibina em ratos submetidos a estresse crônico, avaliando comportamento, neurogênese hipocampal, expressão de BDNF e atividade do eixo hipotálamo-hipófise-adrenal. Duas doses de psilocibina, com sete dias de intervalo, reverteram a anedonia dos animais estressados, produziram efeitos semelhantes aos de antidepressivos e ação ansiolítica nos testes comportamentais. O tratamento também induziu neurogênese no hipocampo, com aumento de células BrdU, DCX e Ki-67 positivas, e as reduções de BDNF causadas pelo estresse pareceram associadas à normalização da atividade do eixo do estresse. Os resultados reforçam o potencial terapêutico da psilocibina para transtornos depressivos, ainda em modelo animal.\ndoi: 10.1016/j.pnpbp.2026.111710",
+      "slug": "episodio-88-psilocibina-restaura-neuroplasticidade-e-comportamento-apos-estresse-cronico-em-ratos",
+      "number": "88",
+      "topic": "Psilocibina Restaura Neuroplasticidade e Comportamento após Estresse Crônico em Ratos",
+      "iso": "2026-12-30T23:00:02Z",
+      "iso_dur": "PT19M35S",
+      "snippet": "Este estudo investigou os efeitos da psilocibina em ratos submetidos a estresse crônico, avaliando comportamento, neurogênese hipocampal, expressão de…",
+      "page_title": "Ep. 88: Psilocibina Restaura | Pílulas científicas",
+      "meta_desc": "Este estudo investigou os efeitos da psilocibina em ratos submetidos a estresse crônico, avaliando comportamento, neurogênese hipocampal, expressão de…",
+      "doi": "10.1016/j.pnpbp.2026.111710"
+    },
     {
       "id": 77296859,
       "title": "Episódio 87 - GLP-1 e Mortalidade Cardiovascular em Transtornos Mentais Graves",
